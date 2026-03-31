@@ -1,0 +1,46 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "odds-comparison/odds-comparison",
+	"version": "1.0.0",
+	"title": "Odds Comparison",
+	"category": "widgets",
+	"icon": "chart-line",
+	"description": "Compare decimal, fractional, or American odds across multiple bookmakers.",
+	"keywords": ["odds", "betting", "bookmaker"],
+	"textdomain": "odds-comparison",
+	"supports": {
+		"html": false,
+		"align": true
+	},
+	"attributes": {
+		"market": {
+			"type": "string",
+			"default": "football"
+		},
+		"eventKey": {
+			"type": "string",
+			"default": "demo-match"
+		},
+		"displayFormat": {
+			"type": "string",
+			"default": "decimal"
+		},
+		"bookmakerIds": {
+			"type": "array",
+			"default": []
+		}
+	},
+	"example": {
+		"attributes": {
+			"market": "football",
+			"eventKey": "demo-match",
+			"displayFormat": "decimal"
+		}
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css",
+	"viewScript": "file:./view.js"
+}
+
