@@ -1,0 +1,14 @@
+{
+	"name": "odds-comparison-plugin",
+	"version": "1.0.0",
+	"private": true,
+	"description": "Odds comparison Gutenberg block build",
+	"scripts": {
+		"build": "wp-scripts build",
+		"start": "wp-scripts start",
+		"format": "wp-scripts format"
+	},
+	"devDependencies": {
+		"@wordpress/scripts": "^30.7.0"
+	}
+}

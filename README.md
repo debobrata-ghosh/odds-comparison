@@ -1,5 +1,3 @@
-# odds-comparison
-Compare betting odds from multiple bookmakers with a Gutenberg block and admin settings
 # Odds Comparison (WordPress plugin)
 
 Compare betting odds from multiple bookmakers in the block editor and on the frontend. Includes an admin settings page, transient caching, a REST endpoint, odds format conversion utilities, and a React-powered Gutenberg block (built with `@wordpress/scripts`).
@@ -29,16 +27,6 @@ Compare betting odds from multiple bookmakers in the block editor and on the fro
 ```bash
 npm run start
 ```
-
-### Smaller ZIP for submission (no `node_modules`)
-
-After `npm run build`, create a release package that excludes `node_modules` and other dev-only paths:
-
-```powershell
-.\build-release.ps1
-```
-
-This writes `odds-comparison-plugin-release.zip` in the plugin folder (override with `-OutputPath "C:\path\to\file.zip"`). Install by uploading the ZIP in **Plugins → Add New → Upload Plugin**, or unzip into `wp-content/plugins/`.
 
 ## Architecture (short)
 
